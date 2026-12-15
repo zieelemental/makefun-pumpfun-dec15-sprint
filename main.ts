@@ -27,7 +27,7 @@ const P = {
   minBuyers: 12,
   minBuyShare: 0.62, // buy volume / total volume in the flow window
   minFlowBuySol: 1.5,
-  maxWhaleShare: 0.6, // largest single buy / window buy volume
+  maxWhaleShare: 0.55, // largest single buy / window buy volume
   momMin: 0.02, // price change over the flow window: at least +2%
   momMax: 0.25, // ...and at most +25% (not chasing a vertical move)
   momLongMax: 1.2, // price change over ~30 min at most +120%

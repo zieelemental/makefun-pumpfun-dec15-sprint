@@ -11,7 +11,7 @@ Pump.fun 6H Paper Sprint (Dec 15): Free Entry, Top 10 Paid — Mature-curve mode
 Entry only on mature, liquid bonding curves (real reserve 10-72 SOL, at least
 150 trades, at least ~15 minutes old) with moderate recent buy flow (buy share
 at least 62% over the last 1,500 slots, at least 12 unique buyers, largest
-buyer at most 60% of buy volume, flow-window momentum +2% to +25%). Stake is
+buyer at most 55% of buy volume, flow-window momentum +2% to +25%). Stake is
 0.08-0.18 SOL scaled by signal score, at most 5 open positions, one round trip
 per mint. Exits are mechanical: estimated net take-profit +22%, trailing stop
 armed at +10% and exiting 7% below the peak, hard stop -13%, flow-reversal
